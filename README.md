@@ -21,5 +21,5 @@ Watch the full tutorial on YouTube: [QR Code Generator Tutorial](https://www.you
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/qr-code-generator.git
+git clone https://github.com/Phasocode/QR-Code-Generator.git
 cd qr-code-generator
